@@ -1,0 +1,13 @@
+{
+  "cucumber.glue": [
+    "src/step-definitions/**/*.ts",
+    "src/support/**/*.ts"
+  ],
+  "cucumber.features": [
+    "features/**/*.feature"
+  ],
+  "cucumberautocomplete.steps": [
+    "src/step-definitions/**/*.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "features/**/*.feature"
+}
