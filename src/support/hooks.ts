@@ -7,7 +7,7 @@ setDefaultTimeout(30 * 1000);
 
 Before(async function (this: CustomWorld, scenario) {
   logger.info(`Starting scenario: ${scenario.pickle.name}`);
-  this.browser = await chromium.launch({ headless: false });
+  this.browser = await chromium.launch({ headless: process.env.CI ? true : false });
   this.context = await this.browser.newContext();
   this.page = await this.context.newPage();
 });
